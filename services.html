@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services & Facilities - A+ International Airport</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+  <div class="min-h-screen flex flex-col">
+ <!-- Navbar Fixed -->
+<nav class="bg-slate-900 text-white px-6 py-2 text-sm shadow-md sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto flex items-center justify-between">
+
+    <!-- Logo -->
+    <h1 class="text-yellow-400 font-semibold tracking-wide text-2xl">
+      A+ International Airport
+    </h1>
+
+    <!-- Menu -->
+    <ul class="flex items-center space-x-6">
+
+      <li><a href="index.html" class="hover:text-yellow-400 transition">Home</a></li>
+      <li><a href="about.html" class="hover:text-yellow-400 transition">About</a></li>
+
+      <!-- Travel Dropdown -->
+      <li class="relative group">
+        <button class="hover:text-yellow-400 flex items-center gap-1">
+          Travel <span class="text-xs">▼</span>
+        </button>
+        <div class="absolute left-0 top-full hidden group-hover:block bg-slate-800 rounded shadow-lg w-40 z-50">
+          <a href="flights.html" class="block px-4 py-2 hover:bg-slate-700">Flights</a>
+          <a href="passenger-info.html" class="block px-4 py-2 hover:bg-slate-700">Passenger Info</a>
+        </div>
+      </li>
+
+      <!-- Services Dropdown -->
+      <li class="relative group">
+        <button class="hover:text-yellow-400 flex items-center gap-1">
+          Services <span class="text-xs">▼</span>
+        </button>
+        <div class="absolute left-0 top-full hidden group-hover:block bg-slate-800 rounded shadow-lg w-44 z-50">
+          <a href="services.html" class="block px-4 py-2 hover:bg-slate-700">Facilities</a>
+          <a href="vip.html" class="block px-4 py-2 hover:bg-slate-700">VIP & Private</a>
+        </div>
+      </li>
+
+      <!-- Company Dropdown -->
+      <li class="relative group">
+        <button class="hover:text-yellow-400 flex items-center gap-1">
+          Company <span class="text-xs">▼</span>
+        </button>
+        <div class="absolute left-0 top-full hidden group-hover:block bg-slate-800 rounded shadow-lg w-40 z-50">
+          <a href="career.html" class="block px-4 py-2 hover:bg-slate-700">Careers</a>
+          <a href="news-media.html" class="block px-4 py-2 hover:bg-slate-700">News</a>
+          <a href="contacts.html" class="block px-4 py-2 hover:bg-slate-700">Contact</a>
+        </div>
+      </li>
+
+    </ul>
+
+  </div>
+</nav>
+
+  <main class="flex-1 bg-slate-100 p-8 space-y-12">
+
+    
+    <section class="bg-white rounded-lg shadow-lg p-8 flex flex-col md:flex-row items-center">
+      <div class="md:w-1/2 mb-6 md:mb-0 text-center md:text-left">
+        <h1 class="text-4xl font-bold text-slate-900 mb-4">Airport Services & Facilities</h1>
+        <p class="text-slate-700">
+          Explore all the facilities and services at A+ International Airport to make your journey smooth and enjoyable.
+        </p>
+      </div>
+      <div class="md:w-1/2 flex justify-center">
+        <img src="images/services.jpg" 
+             alt="Airport Services" 
+             class="rounded-lg shadow-lg max-w-full h-auto">
+      </div>
+    </section>
+
+    
+    <section class="bg-white rounded-lg shadow-lg p-6 flex flex-col md:flex-row items-center">
+      <div class="md:w-1/2 mb-4 md:mb-0">
+        <img src="images/lounge vip.avif" 
+             alt="VIP Lounge" 
+             class="rounded-lg shadow-lg max-w-full h-auto">
+      </div>
+      <div class="md:w-1/2 md:pl-8">
+        <h2 class="text-2xl font-bold text-yellow-400 mb-4">VIP & Business Lounges</h2>
+        <p class="text-slate-700 mb-4">
+          Relax in our luxurious lounges offering refreshments, free Wi-Fi, comfortable seating, and quiet work areas.
+        </p>
+        <div class="flex gap-4">
+          <a href="booking.html" class="px-6 py-3 bg-yellow-400 text-slate-900 font-semibold rounded hover:bg-yellow-500 transition">
+            Book Lounge
+          </a>
+          <a href="contact.html" class="px-6 py-3 border border-yellow-400 text-yellow-400 font-semibold rounded hover:bg-yellow-50 transition">
+            Contact Desk
+          </a>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="bg-white rounded-lg shadow-lg p-6 flex flex-col md:flex-row-reverse items-center">
+      <div class="md:w-1/2 mb-4 md:mb-0">
+        <img src="images/wi-fi.jpg" 
+             alt="Wi-Fi" 
+             class="rounded-lg shadow-lg max-w-full h-auto">
+      </div>
+      <div class="md:w-1/2 md:pr-8">
+        <h2 class="text-2xl font-bold text-yellow-400 mb-4">Free Wi-Fi & Connectivity</h2>
+        <p class="text-slate-700 mb-4">
+          Stay connected with free high-speed Wi-Fi throughout the airport. Power outlets are available near gates and seating areas.
+        </p>
+        <a href="contact.html" class="px-6 py-3 bg-yellow-400 text-slate-900 font-semibold rounded hover:bg-yellow-500 transition">
+          Wi-Fi Support
+        </a>
+      </div>
+    </section>
+
+    
+    <section class="bg-white rounded-lg shadow-lg p-6 flex flex-col md:flex-row items-center">
+      <div class="md:w-1/2 mb-4 md:mb-0">
+        <img src="images/parking.jpg" 
+             alt="Airport Parking" 
+             class="rounded-lg shadow-lg max-w-full h-auto">
+      </div>
+      <div class="md:w-1/2 md:pl-8">
+        <h2 class="text-2xl font-bold text-yellow-400 mb-4">Parking & Transport</h2>
+        <p class="text-slate-700 mb-4">
+          Multiple parking options including short-term, long-term, and VIP valet parking. Shuttle services available to terminals and nearby hotels.
+        </p>
+        <div class="flex gap-4">
+          <a href="booking.html" class="px-6 py-3 bg-yellow-400 text-slate-900 font-semibold rounded hover:bg-yellow-500 transition">
+            Book Parking
+          </a>
+          <a href="contact.html" class="px-6 py-3 border border-yellow-400 text-yellow-400 font-semibold rounded hover:bg-yellow-50 transition">
+            Transport Info
+          </a>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="bg-yellow-400 rounded-lg shadow-2xl p-8 ring-4 ring-yellow-500 animate-pulse">
+      <h2 class="text-3xl font-extrabold text-slate-900 mb-4 flex items-center gap-3">
+        ♿ Accessibility & Assistance
+      </h2>
+      <ul class="list-disc list-inside text-slate-900 space-y-2 mb-4 text-lg font-semibold">
+        <li>Wheelchair assistance available from check-in to boarding gates.</li>
+        <li>Dedicated staff to guide visually impaired passengers.</li>
+        <li>Accessible restrooms and elevators throughout terminals.</li>
+        <li>Priority boarding for passengers with disabilities or special needs.</li>
+      </ul>
+      <a href="contact.html" class="inline-block px-6 py-3 bg-slate-900 text-yellow-400 font-bold rounded hover:bg-slate-800 transition">
+        Request Assistance
+      </a>
+    </section>
+
+    
+    <section class="bg-white rounded-lg shadow-lg p-6">
+      <h2 class="text-2xl font-bold text-yellow-400 mb-4">Contact & Booking Support</h2>
+      <p class="text-slate-700 mb-2">For bookings, assistance, or inquiries about any service:</p>
+      <p class="text-slate-700"><strong>Phone:</strong> +254 000 000 000</p>
+      <p class="text-slate-700"><strong>Email:</strong> services@aplusairport.com</p>
+      <p class="text-slate-700">Available 24/7 for reservations and support.</p>
+    </section>
+
+  </main>
+</div>
+</body>
+</html>

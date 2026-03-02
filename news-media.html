@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <div class="min-h-screen flex flex-col">
+ <!-- Navbar Fixed -->
+<nav class="bg-slate-900 text-white px-6 py-2 text-sm shadow-md sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto flex items-center justify-between">
+
+    <!-- Logo -->
+    <h1 class="text-yellow-400 font-semibold tracking-wide text-2xl">
+      A+ International Airport
+    </h1>
+
+    <!-- Menu -->
+    <ul class="flex items-center space-x-6">
+
+      <li><a href="index.html" class="hover:text-yellow-400 transition">Home</a></li>
+      <li><a href="about.html" class="hover:text-yellow-400 transition">About</a></li>
+
+      <!-- Travel Dropdown -->
+      <li class="relative group">
+        <button class="hover:text-yellow-400 flex items-center gap-1">
+          Travel <span class="text-xs">▼</span>
+        </button>
+        <div class="absolute left-0 top-full hidden group-hover:block bg-slate-800 rounded shadow-lg w-40 z-50">
+          <a href="flights.html" class="block px-4 py-2 hover:bg-slate-700">Flights</a>
+          <a href="passenger-info.html" class="block px-4 py-2 hover:bg-slate-700">Passenger Info</a>
+        </div>
+      </li>
+
+      <!-- Services Dropdown -->
+      <li class="relative group">
+        <button class="hover:text-yellow-400 flex items-center gap-1">
+          Services <span class="text-xs">▼</span>
+        </button>
+        <div class="absolute left-0 top-full hidden group-hover:block bg-slate-800 rounded shadow-lg w-44 z-50">
+          <a href="services.html" class="block px-4 py-2 hover:bg-slate-700">Facilities</a>
+          <a href="vip.html" class="block px-4 py-2 hover:bg-slate-700">VIP & Private</a>
+        </div>
+      </li>
+
+      <!-- Company Dropdown -->
+      <li class="relative group">
+        <button class="hover:text-yellow-400 flex items-center gap-1">
+          Company <span class="text-xs">▼</span>
+        </button>
+        <div class="absolute left-0 top-full hidden group-hover:block bg-slate-800 rounded shadow-lg w-40 z-50">
+          <a href="career.html" class="block px-4 py-2 hover:bg-slate-700">Careers</a>
+          <a href="news-media.html" class="block px-4 py-2 hover:bg-slate-700">News</a>
+          <a href="contacts.html" class="block px-4 py-2 hover:bg-slate-700">Contact</a>
+        </div>
+      </li>
+
+    </ul>
+
+  </div>
+</nav>
+    <!-- Announcement Banner -->
+<div class="bg-red-900 text-slate-900 text-center px-6 py-2 font-semibold shadow-md">
+ <mark> 🚨 Attention Passengers: Due to runway maintenance, some flights may be delayed. Check the <a href="flights.html" class="underline hover:text-slate-800">Flight Schedule</a> for updates.</mark>
+</div>
+    <main class="bg-slate-100 min-h-screen py-12 px-6">
+      <div class="max-w-6xl mx-auto">
+        <!-- Page Title -->
+        <div class="text-center mb-12">
+          <h1 class="text-4xl font-bold text-slate-900 mb-4">News & Media</h1>
+          <p class="text-slate-600 max-w-2xl mx-auto">
+            Stay updated with the latest announcements, airport developments,
+            partnerships, and media releases from A+ International Airport.
+          </p>
+        </div>
+
+        <!-- Featured News -->
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden mb-12">
+          <img
+            src="images/new terminal.jpg"
+            alt="Airport Expansion"
+            class="w-full h-72 object-cover"
+          />
+
+          <div class="p-6">
+            <p class="text-yellow-500 font-semibold mb-2">
+              Featured • March 2026
+            </p>
+            <h2 class="text-2xl font-bold text-slate-900 mb-3">
+              A+ Airport Announces New International Terminal
+            </h2>
+            <p class="text-slate-600 mb-4">
+              A+ International Airport has officially launched its new
+              international terminal, designed to improve passenger flow,
+              increase flight capacity, and enhance travel experience.
+            </p>
+            <button
+              class="px-5 py-2 bg-yellow-400 text-slate-900 font-semibold rounded hover:bg-yellow-500 transition"
+            >
+              Read More
+            </button>
+          </div>
+        </div>
+
+        <!-- News Grid -->
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- News Card 1 -->
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition"
+          >
+            <img
+              src="images/vip night lounge.jpg"
+              alt="VIP Lounge"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-5">
+              <p class="text-xs text-slate-500 mb-2">February 2026</p>
+              <h3 class="text-lg font-semibold text-slate-900 mb-2">
+                VIP Lounge Renovation Completed
+              </h3>
+              <p class="text-slate-600 text-sm mb-4">
+                The newly renovated VIP lounge now offers luxury seating,
+                private meeting rooms, and gourmet dining.
+              </p>
+              <a href="#" class="text-yellow-500 font-medium hover:underline">
+                View Details
+              </a>
+            </div>
+          </div>
+
+          <!-- News Card 2 -->
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition"
+          >
+            <img
+              src="images/new airline.jpg"
+              alt="New Airline"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-5">
+              <p class="text-xs text-slate-500 mb-2">January 2026</p>
+              <h3 class="text-lg font-semibold text-slate-900 mb-2">
+                New Airline Partnership Announced
+              </h3>
+              <p class="text-slate-600 text-sm mb-4">
+                A+ Airport welcomes a new airline partner expanding travel
+                routes across Europe and Asia.
+              </p>
+              <a href="#" class="text-yellow-500 font-medium hover:underline">
+                View Details
+              </a>
+            </div>
+          </div>
+
+          <!-- News Card 3 -->
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition"
+          >
+            <img
+              src="images/security.jpg"
+              alt="Security Upgrade"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-5">
+              <p class="text-xs text-slate-500 mb-2">December 2025</p>
+              <h3 class="text-lg font-semibold text-slate-900 mb-2">
+                Improved Security & Faster Screening
+              </h3>
+              <p class="text-slate-600 text-sm mb-4">
+                Advanced scanning systems have been installed to ensure safety
+                while reducing waiting time.
+              </p>
+              <a href="#" class="text-yellow-500 font-medium hover:underline">
+                View Details
+              </a>
+            </div>
+          </div>
+        </div>
+        <!-- Photo Gallery Section -->
+        <div class="mt-16 max-w-6xl mx-auto">
+          <h2 class="text-3xl font-bold text-slate-900 mb-6 text-center">
+            Airport in Action
+          </h2>
+          <p class="text-slate-600 mb-8 text-center max-w-2xl mx-auto">
+            A glimpse into the daily operations, events, and behind-the-scenes
+            at A+ International Airport.
+          </p>
+
+          <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+            <!-- Gallery Image 1 -->
+            <div class="relative group overflow-hidden rounded-lg shadow-lg">
+              <img
+                src="images/plane arrival.jpg"
+                alt="Plane Arrival"
+                class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+              <div
+                class="absolute inset-0 bg-black bg-opacity-40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition"
+              >
+                <p class="text-white font-semibold">Plane Arrival</p>
+              </div>
+            </div>
+
+            <!-- Gallery Image 2 -->
+            <div class="relative group overflow-hidden rounded-lg shadow-lg">
+              <img
+                src="images/check in.jpg"
+                alt="Staff at Check-in"
+                class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+              <div
+                class="absolute inset-0 bg-black bg-opacity-40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition"
+              >
+                <p class="text-white font-semibold">Check-in Staff</p>
+              </div>
+            </div>
+
+            <!-- Gallery Image 3 -->
+            <div class="relative group overflow-hidden rounded-lg shadow-lg">
+              <img
+                src="images/vip service.jpg"
+                alt="VIP Service"
+                class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+              <div
+                class="absolute inset-0 bg-black bg-opacity-40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition"
+              >
+                <p class="text-white font-semibold">VIP Services</p>
+              </div>
+            </div>
+
+            <!-- Gallery Image 4 -->
+            <div class="relative group overflow-hidden rounded-lg shadow-lg">
+              <img
+                src="images/passenger boarding a plane.jpg"
+                alt="Boarding Plane"
+                class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+              <div
+                class="absolute inset-0 bg-black bg-opacity-40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition"
+              >
+                <p class="text-white font-semibold">Boarding Process</p>
+              </div>
+            </div>
+
+            <!-- Gallery Image 5 -->
+            <div class="relative group overflow-hidden rounded-lg shadow-lg">
+              <img
+                src="images/security check.jpg"
+                alt="Security Check"
+                class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+              <div
+                class="absolute inset-0 bg-black bg-opacity-40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition"
+              >
+                <p class="text-white font-semibold">Security Screening</p>
+              </div>
+            </div>
+
+            <!-- Gallery Image 6 -->
+            <div class="relative group overflow-hidden rounded-lg shadow-lg">
+              <img
+                src="images/cabin crew.jpg"
+                alt="Airport Event"
+                class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-105"
+              />
+              <div
+                class="absolute inset-0 bg-black bg-opacity-40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition"
+              >
+                <p class="text-white font-semibold">Airport Events</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Media Contact Section -->
+        <div class="mt-16 bg-slate-900 text-white rounded-lg p-8 text-center">
+          <h2 class="text-2xl font-bold mb-4">Media & Press Inquiries</h2>
+          <p class="mb-6 text-slate-300">
+            Journalists and media representatives can contact our communications
+            department for interviews, press releases, and official statements.
+          </p>
+          <button
+            class="px-6 py-3 bg-yellow-400 text-slate-900 font-semibold rounded hover:bg-yellow-500 transition"
+          >
+            Contact Media Team
+          </button>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

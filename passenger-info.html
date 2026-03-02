@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Passenger Info - A+ International Airport</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <div class="min-h-screen flex flex-col">
+      <!-- Navbar Fixed -->
+      <nav
+        class="bg-slate-900 text-white px-6 py-2 text-sm shadow-md sticky top-0 z-50"
+      >
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+          <!-- Logo -->
+          <h1 class="text-yellow-400 font-semibold tracking-wide text-2xl">
+            A+ International Airport
+          </h1>
+
+          <!-- Menu -->
+          <ul class="flex items-center space-x-6">
+            <li>
+              <a href="index.html" class="hover:text-yellow-400 transition"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a href="about.html" class="hover:text-yellow-400 transition"
+                >About</a
+              >
+            </li>
+
+            <!-- Travel Dropdown -->
+            <li class="relative group">
+              <button class="hover:text-yellow-400 flex items-center gap-1">
+                Travel <span class="text-xs">▼</span>
+              </button>
+              <div
+                class="absolute left-0 top-full hidden group-hover:block bg-slate-800 rounded shadow-lg w-40 z-50"
+              >
+                <a
+                  href="flights.html"
+                  class="block px-4 py-2 hover:bg-slate-700"
+                  >Flights</a
+                >
+                <a
+                  href="passenger-info.html"
+                  class="block px-4 py-2 hover:bg-slate-700"
+                  >Passenger Info</a
+                >
+              </div>
+            </li>
+
+            <!-- Services Dropdown -->
+            <li class="relative group">
+              <button class="hover:text-yellow-400 flex items-center gap-1">
+                Services <span class="text-xs">▼</span>
+              </button>
+              <div
+                class="absolute left-0 top-full hidden group-hover:block bg-slate-800 rounded shadow-lg w-44 z-50"
+              >
+                <a
+                  href="services.html"
+                  class="block px-4 py-2 hover:bg-slate-700"
+                  >Facilities</a
+                >
+                <a href="vip.html" class="block px-4 py-2 hover:bg-slate-700"
+                  >VIP & Private</a
+                >
+              </div>
+            </li>
+
+            <!-- Company Dropdown -->
+            <li class="relative group">
+              <button class="hover:text-yellow-400 flex items-center gap-1">
+                Company <span class="text-xs">▼</span>
+              </button>
+              <div
+                class="absolute left-0 top-full hidden group-hover:block bg-slate-800 rounded shadow-lg w-40 z-50"
+              >
+                <a href="career.html" class="block px-4 py-2 hover:bg-slate-700"
+                  >Careers</a
+                >
+                <a
+                  href="news-media.html"
+                  class="block px-4 py-2 hover:bg-slate-700"
+                  >News</a
+                >
+                <a
+                  href="contacts.html"
+                  class="block px-4 py-2 hover:bg-slate-700"
+                  >Contact</a
+                >
+              </div>
+            </li>
+          </ul>
+        </div>
+      </nav>
+
+      <main class="flex-1 bg-slate-100 p-8 space-y-12">
+        <section
+          class="bg-white rounded-lg shadow-lg p-6 flex flex-col md:flex-row items-center"
+        >
+          <div class="md:w-1/2 mb-6 md:mb-0 text-center md:text-left">
+            <h1 class="text-4xl font-bold text-slate-900 mb-4">
+              Passenger Information
+            </h1>
+            <p class="text-slate-700">
+              Everything you need to know for a smooth travel experience:
+              check-in, baggage, security, accessibility, and airport services.
+            </p>
+          </div>
+          <div class="md:w-1/2 flex justify-center">
+            <img
+              src="images/family at an airport.jpg"
+              alt="Passengers at airport"
+              class="rounded-lg shadow-lg max-w-full h-50"
+            />
+          </div>
+        </section>
+
+        <section class="bg-white rounded-lg shadow-lg p-6">
+          <h2 class="text-2xl font-bold text-yellow-400 mb-4">
+            Check-in Information
+          </h2>
+          <ul class="list-disc list-inside text-slate-700 space-y-1">
+            <li>
+              Arrive at least 3 hours before international flights and 2 hours
+              for domestic flights.
+            </li>
+            <li>Online check-in is available 24 hours before departure.</li>
+            <li>
+              Have your passport/ID and ticket ready at check-in counters.
+            </li>
+            <li>
+              Use dedicated priority counters for families, elderly, and
+              passengers with disabilities.
+            </li>
+          </ul>
+        </section>
+
+        <section class="bg-white rounded-lg shadow-lg p-6">
+          <h2 class="text-2xl font-bold text-yellow-400 mb-4">Baggage Rules</h2>
+          <ul class="list-disc list-inside text-slate-700 space-y-1">
+            <li>Carry-on allowance: 7kg per passenger.</li>
+            <li>Checked baggage: 20kg for economy, 30kg for business class.</li>
+            <li>
+              Prohibited items include flammable liquids, sharp objects, and
+              weapons.
+            </li>
+            <li>
+              Special assistance for passengers with extra baggage due to
+              medical equipment.
+            </li>
+          </ul>
+        </section>
+
+        <section class="bg-white rounded-lg shadow-lg p-6">
+          <h2 class="text-2xl font-bold text-yellow-400 mb-4">
+            Security & Safety
+          </h2>
+          <ul class="list-disc list-inside text-slate-700 space-y-1">
+            <li>
+              All passengers must pass through security screening before
+              boarding.
+            </li>
+            <li>
+              Liquids must be in containers of 100ml or less, placed in a
+              transparent bag.
+            </li>
+            <li>
+              Follow airport staff instructions for smooth and safe security
+              checks.
+            </li>
+            <li>
+              Accessible security lanes are available for passengers with
+              reduced mobility.
+            </li>
+          </ul>
+        </section>
+
+        <section class="bg-white rounded-lg shadow-lg p-6">
+          <h2 class="text-2xl font-bold text-yellow-400 mb-4">
+            <mark>Accessibility & Assistance!!!!</mark>
+          </h2>
+          <ul class="list-disc list-inside text-slate-700 space-y-1">
+            <li>
+              Wheelchair assistance available from check-in to boarding gates.
+            </li>
+            <li>Dedicated staff to guide visually impaired passengers.</li>
+            <li>
+              Accessible restrooms and elevators throughout the terminals.
+            </li>
+            <li>
+              Priority boarding for passengers with disabilities or special
+              needs.
+            </li>
+            <li>
+              Special seating and boarding arrangements for elderly or pregnant
+              passengers.
+            </li>
+          </ul>
+        </section>
+
+        <section class="bg-white rounded-lg shadow-lg p-6">
+          <h2 class="text-2xl font-bold text-yellow-400 mb-4">Airport Tips</h2>
+          <ul class="list-disc list-inside text-slate-700 space-y-1">
+            <li>Check your flight status before coming to the airport.</li>
+            <li>Use airport lounges for comfort if you have long layovers.</li>
+            <li>Keep your travel documents and boarding pass handy.</li>
+            <li>
+              Follow signage and digital displays for gates and boarding info.
+            </li>
+            <li>Request assistance early if you have accessibility needs.</li>
+          </ul>
+        </section>
+
+        <section class="bg-white rounded-lg shadow-lg p-6">
+          <h2 class="text-2xl font-bold text-yellow-400 mb-4">
+            Contact & Assistance
+          </h2>
+          <p class="text-slate-700 mb-2">
+            For any special assistance or queries, contact our Passenger Support
+            Desk:
+          </p>
+          <p class="text-slate-700"><strong>Phone:</strong> +254 000 000 000</p>
+          <p class="text-slate-700">
+            <strong>Email:</strong> support@aplusairport.com
+          </p>
+          <p class="text-slate-700">
+            Available 24/7 for assistance with accessibility, check-in, or
+            flight queries.
+          </p>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
